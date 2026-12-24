@@ -19,8 +19,10 @@ release: "1"
 contents:
   - src: "./bin/"
     dst: "/usr/local/bin/"
+
   - src: "./build/appicon.png"
     dst: "/usr/share/icons/hicolor/128x128/apps/.png"
+
   - src: "./build/linux/.desktop"
     dst: "/usr/share/applications/.desktop"
 
