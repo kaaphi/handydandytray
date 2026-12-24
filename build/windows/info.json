@@ -1,9 +1,11 @@
 {
 	"fixed": {
-		"file_version": "0.0.1-dev"
+		"file_version": "0.0.1-dev",
+		"product_version": "0.0.1-dev"
 	},
 	"info": {
-		"0000": {
+		"0409": {
+			"FileVersion": "0.0.1-dev",
 			"ProductVersion": "0.0.1-dev",
 			"CompanyName": "kaaphi.com",
 			"FileDescription": "Handy Dandy Tray",
